@@ -641,6 +641,118 @@
     </div>
 
 
+    <!-- ===================== SLIDE · CARTELERA PRAXILAB (añadido para el SENA CLEM) =====================
+         Textos de cada simulador tomados de plantilla-mapeo-praxilab/catalogo.js (guías para docentes,
+         revisadas el 12-nov-2026). Identidad PraxiLab solo dentro del panel: azul noche #0C1730, acento #4C8DFF. -->
+    <div class="slide" id="slidePraxilab">
+        <style>
+            .px-panel { background: linear-gradient(135deg, #0C1730 0%, #16264A 100%); border-radius: 20px; padding: 34px 36px 30px; margin-top: 26px; box-shadow: 0 10px 34px rgba(12,23,48,0.25); }
+            .px-top { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 26px; }
+            .px-logo { height: 46px; width: auto; display: block; }
+            .px-tag { color: #9FB3D9; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 0.95em; letter-spacing: 0.04em; }
+            .px-lines { display: grid; grid-template-columns: 1fr 3fr 1fr; gap: 16px; }
+            .px-line-h { color: #4C8DFF; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.78em; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px; }
+            .px-group { display: grid; gap: 14px; }
+            .px-group.three { grid-template-columns: repeat(3, 1fr); }
+            .px-card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.10); border-top: 5px solid var(--c); border-radius: 14px; padding: 18px 18px 16px; color: #E6ECF7; display: flex; flex-direction: column; height: 100%; box-sizing: border-box; }
+            .px-name { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.22em; color: #FFFFFF; margin-bottom: 8px; display: flex; align-items: center; gap: 9px; }
+            .px-name i { width: 12px; height: 12px; border-radius: 3px; background: var(--c); display: inline-block; flex: none; }
+            .px-does { font-size: 0.9em; line-height: 1.5; margin: 0 0 12px; color: #E6ECF7; }
+            .px-fmt { align-self: flex-start; background: rgba(76,141,255,0.18); color: #CFE0FF; border-radius: 999px; padding: 4px 11px; font-size: 0.74em; font-weight: 600; margin-bottom: 10px; }
+            .px-ev { font-size: 0.78em; line-height: 1.45; color: #9FB3D9; margin: auto 0 0; }
+            .px-ev b { color: #C9D6EE; font-weight: 600; }
+            @media (max-width: 1100px) { .px-lines { grid-template-columns: 1fr; } .px-group.three { grid-template-columns: 1fr; } }
+        </style>
+        <div class="slide-header">
+            <h1>🧪 Simuladores PraxiLab</h1>
+            <h2>La línea de simulación profesional para la práctica contable: auditoría, tributaria y sostenibilidad</h2>
+            <div class="slide-number"></div>
+        </div>
+        <div class="slide-content">
+            <p style="color:#555;line-height:1.7;">Además de CompanyGame, el mapeo considera los simuladores <strong style="color:var(--primary-dark);">PraxiLab</strong>. En ellos el aprendiz no responde preguntas sobre la norma: <strong>hace el trabajo</strong>. Recibe el encargo de una empresa colombiana ficticia, lee el expediente con criterio y entrega lo que entregaría un contador, acompañado por personajes con IA que orientan, revisan o presionan, como en una firma real.</p>
+
+            <div class="px-panel">
+                <div class="px-top">
+                    <img class="px-logo" src="assets/logo-praxilab-negativo.svg" alt="PraxiLab">
+                    <span class="px-tag">5 simuladores · 3 líneas del ejercicio profesional</span>
+                </div>
+                <div class="px-lines">
+                    <div>
+                        <div class="px-line-h">Auditoría</div>
+                        <div class="px-group">
+                            <div class="px-card" style="--c:#4B49C6;">
+                                <div class="px-name"><i></i>AudiTek</div>
+                                <p class="px-does">Audita una empresa colombiana bajo las NIA, de la aceptación del cliente al dictamen firmado.</p>
+                                <span class="px-fmt">Individual</span>
+                                <p class="px-ev"><b>Entrega:</b> dictamen firmado, informe de auditoría detallado y carta a la gerencia, con sus papeles de trabajo.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="px-line-h">Tributaria</div>
+                        <div class="px-group three">
+                            <div class="px-card" style="--c:#4A968E;">
+                                <div class="px-name"><i></i>RentaSim</div>
+                                <p class="px-does">Concilia la contabilidad NIIF con lo fiscal y liquida la declaración de renta de una empresa.</p>
+                                <span class="px-fmt">Individual · 15 a 20 h</span>
+                                <p class="px-ev"><b>Entrega:</b> memorando de riesgos, conciliación fiscal, declaración de renta y carta a la gerencia.</p>
+                            </div>
+                            <div class="px-card" style="--c:#C77400;">
+                                <div class="px-name"><i></i>TerriTek</div>
+                                <p class="px-does">Decide en qué municipio se paga el ICA de una empresa que opera en varios, y defiende esa posición.</p>
+                                <span class="px-fmt">Individual · hasta 3 rondas de 30 a 45 min</span>
+                                <p class="px-ev"><b>Entrega:</b> atribución de cada ingreso a su municipio, retenciones con soporte, fundamento y defensa ante el municipio.</p>
+                            </div>
+                            <div class="px-card" style="--c:#C43B18;">
+                                <div class="px-name"><i></i>ProcediTek</div>
+                                <p class="px-does">Defiende a un cliente ante la DIAN: requerimiento especial, liquidación oficial y recurso de reconsideración.</p>
+                                <span class="px-fmt">En firma de 3 o 4 con roles · 7 a 14 h</span>
+                                <p class="px-ev"><b>Entrega:</b> memorando de estrategia, índice probatorio, cuadros de sanciones, escritos radicados y memorando al cliente.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="px-line-h">Sostenibilidad</div>
+                        <div class="px-group">
+                            <div class="px-card" style="--c:#4E8A20;">
+                                <div class="px-name"><i></i>SosteniTek ESG</div>
+                                <p class="px-does">Decide qué asuntos de sostenibilidad son materiales y lo sostiene cuando la gerencia presiona.</p>
+                                <span class="px-fmt">Individual · 19 a 24 h</span>
+                                <p class="px-ev"><b>Entrega:</b> matriz de doble materialidad, decisión sobre cada dato no financiero y sustentación escrita.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-grid cols4" style="margin-top:30px;">
+                <div class="card bd-teal">
+                    <div class="card-icon">📁</div>
+                    <h3>Un encargo completo</h3>
+                    <p>Un expediente que hay que leer con criterio y un cliente con nombre propio, como en el ejercicio real.</p>
+                </div>
+                <div class="card bd-green">
+                    <div class="card-icon">⚖️</div>
+                    <h3>Decisiones con fundamento</h3>
+                    <p>Cada ajuste, hallazgo o posición se sustenta en la norma y en la prueba. No hay opciones servidas.</p>
+                </div>
+                <div class="card bd-amber">
+                    <div class="card-icon">🎯</div>
+                    <h3>Una nota defendible</h3>
+                    <p>El simulador califica con reglas fijas contra la clave del caso. <strong>La IA no decide qué es correcto.</strong></p>
+                </div>
+                <div class="card bd-purple">
+                    <div class="card-icon">🧭</div>
+                    <h3>Integrado al curso</h3>
+                    <p>El instructor lo ancla a su curso, sigue el avance de cada aprendiz y la nota llega sola al libro de calificaciones.</p>
+                </div>
+            </div>
+
+            <p style="color:#555;line-height:1.7;margin-top:26px;">En el SENA CLEM, <strong>AudiTek</strong> y <strong>SosteniTek ESG</strong> aparecen en las fichas como complemento de CompanyGame en cuatro programas, marcados como <span style="color:#6E7FC4;font-weight:600;">+ (PraxiLab)</span>.</p>
+        </div>
+    </div>
+
+
     <!-- ===================== SLIDE 3: LO QUE YA SE PUEDE HACER ===================== -->
     <div class="slide" id="slide3">
         <div class="slide-header">

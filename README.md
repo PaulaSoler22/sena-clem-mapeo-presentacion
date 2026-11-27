@@ -14,18 +14,19 @@ en qué nivel y duración. Donde el mapeo sugiere un simulador PraxiLab, aparece
 - **14 simuladores** del catálogo CompanyGame
 - **3 niveles de formación**: del curso complementario de 20 h al tecnólogo de 27 meses
 
-## Contenido — 10 slides (≈ 20–25 minutos)
+## Contenido — 11 slides (≈ 22–27 minutos)
 
 1. Portada y contexto
 2. Cartelera de simuladores CompanyGame · **fijo**
-3. Lo que ya se puede hacer hoy: cuatro cifras y dos rutas del curso corto al tecnólogo
-4. Alcance por nivel de formación
-5. Ficha · Formación tecnológica (10 programas)
-6. Ficha · Formación técnica (8 programas)
-7. Ficha · Formación complementaria (15 cursos)
-8. Tres formas de llevar el simulador al curso (A / B / C) · **fijo**
-9. Evidencia de aprendizaje
-10. Cierre y contacto · **fijo**
+3. Simuladores PraxiLab: los cinco simuladores por línea (auditoría, tributaria, sostenibilidad)
+4. Lo que ya se puede hacer hoy: cuatro cifras y dos rutas del curso corto al tecnólogo
+5. Alcance por nivel de formación
+6. Ficha · Formación tecnológica (10 programas)
+7. Ficha · Formación técnica (8 programas)
+8. Ficha · Formación complementaria (15 cursos)
+9. Tres formas de llevar el simulador al curso (A / B / C) · **fijo**
+10. Evidencia de aprendizaje
+11. Cierre y contacto · **fijo**
 
 ## Cómo verla
 
